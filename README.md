@@ -4,7 +4,11 @@
 
 **Stateful workflows · checkpoints · human approval**
 
-[Interactive API tree](https://asimali004.github.io/ai-engineering-api-notebooks/langgraph.html) · [Kaggle notebook](https://www.kaggle.com/code/syedasimalishah/langgraph-from-basics-to-durable-agents) · [Open notebook](./langgraph-from-basics-to-durable-agents.ipynb) · [Practical project](#practical-project) · [All 13 workshops](https://github.com/asimali004/ai-engineering-api-notebooks)
+[Kaggle notebook](https://www.kaggle.com/code/syedasimalishah/langgraph-from-basics-to-durable-agents) · [Open notebook](./langgraph-from-basics-to-durable-agents.ipynb) · [Practical project](#practical-project) · [All 13 workshops](https://github.com/asimali004/ai-engineering-api-notebooks)
+
+[![LangGraph API tree — click to explore](api-tree-preview.svg)](https://asimali004.github.io/ai-engineering-api-notebooks/langgraph.html)
+
+**[Launch the interactive API map](https://asimali004.github.io/ai-engineering-api-notebooks/langgraph.html)** — expand branches, search sections and inspect the learning tree.
 
 </div>
 
